@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Random Number</h2>
+
+    <button onclick="changeColor()">Change Bckground Color</button>
+    <script>
+        function changeColor() {
+            //0xFFFFFF is the maxiimum hex color value
+            let randomNumber = Math.floor(Math.random() * 0xFFFFFF);
+            // convert numbet to hexadecimal
+            let hexColor = "#" + randomNumber.toString(16).padStart(6, "0");
+            document.body.style.backgroundColor = hexColor;
+ 
+        }
+    </script>
+</body>
+
+</html>
